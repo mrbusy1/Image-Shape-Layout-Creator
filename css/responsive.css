@@ -1,0 +1,146 @@
+@media(max-width:1100px){
+  :root{--sbar-r:260px}
+}
+
+@media(max-width:900px){
+  .collab-badge{display:none!important}
+  .search-box{display:none!important}
+}
+
+@media(max-width:768px){
+  :root{
+    --sbar-l:50px;
+    --sbar-r:100%;
+    --hdr:48px;
+    --bar:36px
+  }
+  
+  #hdr{
+    padding:0 8px;
+    gap:6px
+  }
+  .logo span{display:none}
+  .btn-action span{display:none}
+  .btn-action{padding:0 8px}
+  .v-divider{margin:0 2px}
+  
+  #ws{
+    flex-direction:column
+  }
+  
+  #tsb{
+    flex-direction:row;
+    width:100%;
+    height:48px;
+    padding:0 8px;
+    border-right:none;
+    border-bottom:1px solid var(--b);
+    justify-content:center;
+    gap:16px;
+    overflow-y:hidden;
+    overflow-x:auto
+  }
+  .tb{
+    width:36px;
+    height:36px
+  }
+  .td{
+    width:1px;
+    height:20px;
+    background:var(--b);
+    margin:0 4px
+  }
+  
+  #left-drawer{
+    width:100%;
+    left:0;
+    top:48px;
+    bottom:0;
+    box-shadow:0 8px 24px var(--sh);
+    transform:translateY(0)
+  }
+  #left-drawer.collapsed{
+    transform:translateY(100%)
+  }
+  
+  #cv{
+    order:1;
+    flex:1
+  }
+  #cv-wrap{
+    padding:16px
+  }
+  
+  #sbar{
+    order:2;
+    height:38vh;
+    width:100%;
+    border-left:none;
+    border-top:1px solid var(--b)
+  }
+  .sidebar-tabs{
+    background:var(--c)
+  }
+  .tab-btn{
+    padding:8px 4px;
+    font-size:10px
+  }
+  .sidebar-content{
+    padding:12px
+  }
+  .sidebar-section-title{
+    margin:12px 0 6px 0
+  }
+  
+  #up-lib{
+    grid-template-columns:repeat(3,1fr);
+    gap:8px
+  }
+}
+
+@media(max-width:480px){
+  :root{
+    --hdr:44px
+  }
+  #hdr{
+    padding:0 6px;
+    gap:4px
+  }
+  .btn-publish{
+    padding:0 10px;
+    font-size:11px
+  }
+  #up-lib{
+    grid-template-columns:repeat(2,1fr)
+  }
+  .spr{
+    flex-direction:column;
+    gap:0
+  }
+  .spr .hf{
+    width:100%
+  }
+  #cv-wrap{
+    padding:8px
+  }
+  #bar{
+    padding:0 8px;
+    gap:6px
+  }
+  .br{
+    display:none!important
+  }
+}
+
+@media print{
+  @page{margin:0}
+  body{background:white!important}
+  #cv-page{
+    width:100%!important;
+    height:auto!important;
+    min-height:100vh!important;
+    box-shadow:none!important;
+    margin:0!important;
+    padding:0!important
+  }
+}
