@@ -1,0 +1,82 @@
+# LICENSE — ALL RIGHTS RESERVED
+
+**Copyright (c) 2026 Muhammad Sufian Amjad (Mr. Busy). All rights reserved.**
+
+Product: **Image Shape & Layout Creator**
+Author & owner: **Muhammad Sufian Amjad**, known as **Mr. Busy**
+GitHub: <https://github.com/mrbusy1> · Profile: <https://mrbusy.me/> · Studio: <https://ai-1.art/>
+Contact: <hello@mrbusy.me>
+
+This is **proprietary, closed-source software** — not open source, not public domain, and not
+released under MIT, Apache, GPL, BSD or any other permissive or copyleft licence. No such licence
+applies to this repository, its source code, its build output, or its design assets.
+
+---
+
+## 1. What you MAY do
+
+* Download and **install and run** the application for your own personal or internal business use.
+* **Use the images, layouts and exports you create** with the application — those output files
+  belong to you, and this licence places no restriction on them.
+* Read the source code in this repository for **personal, private study only**.
+* **Link to** this repository, and share the official download links or the repository URL.
+* Report bugs and suggest improvements (see section 3).
+
+## 2. What you MAY NOT do
+
+Without **prior written permission** from Muhammad Sufian Amjad (Mr. Busy):
+
+* **Do not copy, clone, fork, duplicate or imitate this project.** Making a copy of this repository
+  under another name, a "mirror", a rebuilt version, or a look-alike/derivative application that
+  reproduces its interface, feature set or code, is not permitted.
+* **Do not redistribute, republish, re-host, sublicense or sell** the source code, the installers,
+  the portable executables, or any part of them — free or paid, modified or unmodified.
+* **Do not remove, alter, obscure or replace** this LICENSE file, the copyright notice, or the
+  author credit ("Design and developed by Mr.Busy") anywhere in the application, its files,
+  its documentation or its binaries.
+* **Do not decompile, reverse engineer, or extract** the source from the packaged `.exe`,
+  installers, or `app.asar` archive.
+* **Do not use this software or its assets** to build a competing product or service.
+* **Do not use the name, branding, or "Mr. Busy" / "AI-1 ART" marks** to promote your own work,
+  and do not imply endorsement, affiliation, sponsorship or partnership.
+
+## 3. Contributions — request first, do not send code unasked
+
+This project is **not open for unsolicited contributions, pull requests or forks.**
+
+If you would like to contribute — a feature, a shape, a layout, a template, a translation, or a fix —
+**send a request first** to <hello@mrbusy.me> or open a GitHub Issue describing what you intend to do.
+Wait for an explicit written "yes" before writing or submitting any code.
+
+Any contribution that is accepted and incorporated becomes the property of Muhammad Sufian Amjad
+(Mr. Busy), unless a separate written agreement states otherwise. Contributions submitted without a
+prior agreement are not reviewed and are removed.
+
+## 4. Trademarks
+
+"Image Shape & Layout Creator", "Mr. Busy", "mrbusy.me", "AI-1 ART" and "ai-1.art" are the marks of
+Muhammad Sufian Amjad and may not be used without permission.
+
+## 5. No warranty
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.
+IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
+OTHER DEALINGS IN THE SOFTWARE.
+
+Because the software runs fully offline, it also collects no telemetry and stores nothing off your
+machine. Your images never leave your computer.
+
+## 6. Enforcement
+
+Mr. Busy actively monitors GitHub and other hosting platforms for copies, clones and mirrors of this
+project and will request their removal under the DMCA and applicable copyright law.
+
+Permission requests for commercial licensing, redistribution, white-labelling or academic use are
+welcome — write to <hello@mrbusy.me>.
+
+---
+
+**TL;DR — Free to install and use. Yours to keep whatever you design. Not yours to copy, clone, fork,
+re-host, resell, or strip the credit from. Want to help improve it? Ask first at hello@mrbusy.me.**
