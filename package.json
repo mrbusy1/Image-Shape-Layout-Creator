@@ -1,0 +1,100 @@
+{
+  "name": "image-shape-layout-creator",
+  "productName": "Image Shape & Layout Creator",
+  "version": "2.1.0",
+  "description": "Offline desktop editor for image shapes, photo grids, collages and layouts. Design and developed by Mr.Busy (Sufian Amjad) — https://mrbusy.me/ · https://ai-1.art/",
+  "main": "main.js",
+  "author": {
+    "name": "Muhammad Sufian Amjad (Mr.Busy)",
+    "email": "hello@mrbusy.me",
+    "url": "https://mrbusy.me/"
+  },
+  "homepage": "https://mrbusy.me/",
+  "license": "SEE LICENSE IN LICENSE",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mrbusy1/Image-Shape-Layout-Creator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mrbusy1/Image-Shape-Layout-Creator/issues"
+  },
+  "funding": {
+    "type": "individual",
+    "url": "https://mrbusy.me/contact/"
+  },
+  "scripts": {
+    "start": "electron .",
+    "dist:win": "electron-builder --win nsis portable",
+    "dist:mac": "electron-builder --mac dmg",
+    "dist:linux": "electron-builder --linux AppImage deb"
+  },
+  "devDependencies": {
+    "electron": "^38.0.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "art.ai-1.imageshapelayoutcreator",
+    "productName": "Image Shape & Layout Creator",
+    "copyright": "Copyright © 2026 Muhammad Sufian Amjad (Mr.Busy). All rights reserved. — https://mrbusy.me/",
+    "files": [
+      "main.js",
+      "preload.js",
+      "src/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "LICENSE",
+        "to": "LICENSE.txt"
+      }
+    ],
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "fileAssociations": [
+      {
+        "ext": "islc",
+        "name": "ISLC Project",
+        "description": "Image Shape & Layout Creator project"
+      }
+    ],
+    "win": {
+      "icon": "build/icon.ico",
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "license": "LICENSE",
+      "shortcutName": "Image Shape & Layout Creator",
+      "artifactName": "ImageShapeLayoutCreator-Setup-${version}.exe"
+    },
+    "mac": {
+      "icon": "build/icon.png",
+      "category": "public.app-category.graphics-design"
+    },
+    "linux": {
+      "icon": "build/icon.png",
+      "category": "Graphics"
+    },
+    "portable": {
+      "artifactName": "ImageShapeLayoutCreator-Portable-${version}.exe"
+    }
+  }
+}

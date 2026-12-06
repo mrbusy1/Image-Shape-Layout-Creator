@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self' data:">
+<title>Image Shape &amp; Layout Creator — by Mr.Busy</title>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand">
+      <img src="assets/icon.png" alt="" class="logo">
+      <div class="brand-txt"><strong>Image Shape &amp; Layout Creator</strong><input id="doc-name" value="Untitled design" spellcheck="false" aria-label="Design name"></div>
+    </div>
+    <div class="tb-group">
+      <button class="tb" data-act="new" title="New design (Ctrl+N)"><i data-i="file"></i><span>New</span></button>
+      <button class="tb" data-act="open" title="Open project (Ctrl+O)"><i data-i="folder"></i><span>Open</span></button>
+      <button class="tb" data-act="save" title="Save project (Ctrl+S)"><i data-i="save"></i><span>Save</span></button>
+      <span class="sep"></span>
+      <button class="tb icon" data-act="undo" id="btn-undo" title="Undo (Ctrl+Z)"><i data-i="undo"></i></button>
+      <button class="tb icon" data-act="redo" id="btn-redo" title="Redo (Ctrl+Y)"><i data-i="redo"></i></button>
+      <button class="tb icon" data-act="reset" title="Reset page"><i data-i="reset"></i></button>
+    </div>
+    <div class="tb-center"><span id="canvas-badge">1080 × 1080 px</span></div>
+    <div class="tb-group right">
+      <button class="tb icon" data-act="theme" title="Light / dark theme"><i data-i="moon"></i></button>
+      <button class="tb icon" data-act="help" title="Shortcuts &amp; help (F1)"><i data-i="help"></i></button>
+      <button class="tb" data-act="print" title="Print (Ctrl+P)"><i data-i="print"></i><span>Print</span></button>
+      <button class="tb" data-act="preview" title="Preview (F5)"><i data-i="eye"></i><span>Preview</span></button>
+      <button class="tb primary" data-act="export" title="Export (Ctrl+E)"><i data-i="download"></i><span>Export</span></button>
+    </div>
+  </header>
+
+  <div id="main">
+    <nav id="rail" aria-label="Tools"></nav>
+    <aside id="drawer"><div id="drawer-head"><h2 id="drawer-title"></h2><button class="x" id="drawer-close" title="Collapse panel"><i data-i="chevl"></i></button></div><div id="drawer-body"></div></aside>
+
+    <section id="stage-col">
+      <div id="toolbar"></div>
+      <div id="stage"><canvas id="cv"></canvas><div id="empty-hint"><i data-i="upload"></i><b>Drop images here</b><span>or pick a layout, grid or template on the left</span></div></div>
+      <div id="bottombar">
+        <div id="pages"></div>
+        <div class="zoom">
+          <button class="tb icon" data-act="zoomout" title="Zoom out"><i data-i="minus"></i></button>
+          <button class="tb" id="zoom-val" data-act="zoom100" title="Actual size">50%</button>
+          <button class="tb icon" data-act="zoomin" title="Zoom in"><i data-i="plus"></i></button>
+          <button class="tb icon" data-act="zoomfit" title="Fit to screen"><i data-i="fit"></i></button>
+        </div>
+      </div>
+    </section>
+
+    <aside id="props"><div id="props-body"></div></aside>
+  </div>
+
+  <footer id="footer">
+    <div class="gh" id="gh-widget">
+      <a class="gh-repo" href="https://github.com/mrbusy1/Image-Shape-Layout-Creator" data-ext title="Open this repository on GitHub"><i data-i="github" data-s="14"></i><span>mrbusy1/Image-Shape-Layout-Creator</span></a>
+      <a class="gh-star" href="https://github.com/mrbusy1/Image-Shape-Layout-Creator" data-ext title="Give this repository a star on GitHub"><i data-i="star" data-s="13"></i><b>Star</b><em id="gh-stars"></em></a>
+      <button class="gh-share" data-act="ghshare" title="Share this repository"><i data-i="share" data-s="13"></i><b>Share</b></button>
+    </div>
+    <span class="tagline">Image Shape &amp; Layout Creator v2.1 · works 100% offline · your images never leave this computer</span>
+    <span class="credit">Design and developed by <b><a href="https://github.com/mrbusy1" data-ext>Mr.Busy</a></b> · Sufian Amjad · <a href="https://mrbusy.me/" data-ext>mrbusy.me</a> · <a href="https://ai-1.art/" data-ext>ai-1.art</a></span>
+  </footer>
+</div>
+
+<div id="modal-root"></div>
+<div id="toasts"></div>
+<div id="ctx-menu" class="menu" hidden></div>
+<div id="print-area"></div>
+<input type="file" id="file-in" accept="image/png,image/jpeg,image/webp,image/gif,image/bmp,image/svg+xml,image/avif" multiple hidden>
+<input type="file" id="folder-in" webkitdirectory multiple hidden>
+<input type="file" id="proj-in" accept=".islc,.json" hidden>
+
+<script src="js/icons.js"></script>
+<script src="js/shapes.js"></script>
+<script src="js/layouts.js"></script>
+<script src="js/core.js"></script>
+<script src="js/editor.js"></script>
+<script src="js/upload.js"></script>
+<script src="js/app.js"></script>
+<script src="js/ui.js"></script>
+</body>
+</html>
